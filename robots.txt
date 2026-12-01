@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /hr-consultancy/backend/
+
+Sitemap: https://rafay183.github.io/hr-consultancy/sitemap.xml
